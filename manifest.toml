@@ -7,7 +7,7 @@ name = "Whitebophir"
 description.en = "Vector drawing collaborative board"
 description.fr = "Tableau de dessin vectoriel collaboratif"
 
-version = "2.18.47~ynh1"
+version = "2.18.48~ynh1"
 
 maintainers = ["bwjtkw", "oiseauroch"]
 
@@ -44,8 +44,8 @@ ram.runtime = "50M"
 
 [resources]
     [resources.sources.main]
-    url = "https://github.com/lovasoa/whitebophir/archive/refs/tags/v2.18.47.tar.gz"
-    sha256 = "e463c4b84a21928a6153def03e24f6b1932afc1c68564bdbddc862a31822eaab"
+    url = "https://github.com/lovasoa/whitebophir/archive/refs/tags/v2.18.48.tar.gz"
+    sha256 = "12c2047cf861c8459ade3c0514d7cd3e643b9296f0c6bf88f82fccb079dbba3a"
     autoupdate.strategy = "latest_github_tag"
 
     [resources.system_user]
